@@ -1,5 +1,5 @@
 
-# STL files
+# STL/3mf files
 
 Print-ready models exported from the CAD sources.
 
